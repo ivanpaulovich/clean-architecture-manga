@@ -17,7 +17,7 @@ public sealed class CurrencyExchangeService : ICurrencyExchange
     public const string HttpClientName = "Fixer";
 
     [SuppressMessage("Minor Code Smell", "S1075:URIs should not be hardcoded", Justification = "<Pending>")]
-    private const string _exchangeUrl = "https://api.exchangeratesapi.io/latest?base=USD";
+    private const string _exchangeUrl = "https://allratestoday.com/api/compat/exchangeratesapi/latest?base=USD";
 
     private readonly IHttpClientFactory _httpClientFactory;
 
